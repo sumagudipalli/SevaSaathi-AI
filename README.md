@@ -307,9 +307,14 @@ Potential improvements include:
 SevaSaathi AI is an independent educational and demonstration prototype. It is not affiliated with, endorsed by, or operated by the Government of Andhra Pradesh or any government department.
 
 Service information and AI-generated explanations are provided for general guidance only. Users should verify current eligibility, document requirements, and application procedures through the relevant official government portals.
+# # Video
 
----
 
-## 📜 License
+https://github.com/user-attachments/assets/f9f0b633-cb05-4e09-ae33-87c28e164633
 
-This project can be shared and adapted under an appropriate open-source license. Add a LICENSE file to the repository before declaring a specific license.
+
+
+
+
+
+
