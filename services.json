@@ -1,0 +1,293 @@
+
+[
+  {
+    "name": "Income Certificate",
+    "category": "Certificates",
+    "department": "Revenue Department",
+    "description": "Certificate providing information about an applicant's annual income.",
+    "eligibility": "Subject to income verification and applicable government rules.",
+    "documents": ["Application form", "Accepted identity proof", "Income supporting records", "Family supporting records, if required"],
+    "portal": "https://vswsonline.ap.gov.in/#/home",
+    "source": "https://apseva.ap.gov.in/"
+  },
+  {
+    "name": "Birth Certificate",
+    "category": "Certificates",
+    "department": "Municipal Administration / Panchayat Raj",
+    "description": "Official record of a person's birth and registration details.",
+    "eligibility": "Applicable to births registered with the competent local authority.",
+    "documents": ["Birth registration details", "Hospital birth record, where applicable", "Parent identity details", "Additional documents for delayed registration, if applicable"],
+    "portal": "https://apseva.ap.gov.in/",
+    "source": "https://krishna.ap.gov.in/service/birth-certificate/"
+  },
+  {
+    "name": "Caste / Community Certificate (Integrated Certificate)",
+    "category": "Certificates",
+    "department": "Revenue Department",
+    "description": "Integrated certificate containing applicable community, nativity and date-of-birth information.",
+    "eligibility": "Subject to community records and verification by the competent authority.",
+    "documents": ["Application form", "SSC marks memo or accepted date-of-birth proof", "Previous community certificate, if available", "Family community supporting records, if required"],
+    "portal": "https://vswsonline.ap.gov.in/#/home",
+    "source": "https://dev.vswsonline.ap.gov.in/assets/User-Manuals/EoDB%20SOP%20final.pdf"
+  },
+  {
+    "name": "OBC Certificate",
+    "category": "Certificates",
+    "department": "Revenue Department",
+    "description": "Information about the Other Backward Classes certificate service.",
+    "eligibility": "Subject to applicable community classification and government rules.",
+    "documents": ["Application form", "Accepted identity proof", "Community supporting records", "Other documents requested by the authority"],
+    "portal": "https://vswsonline.ap.gov.in/#/home",
+    "source": "https://guntur.ap.gov.in/service/revenue-services/"
+  },
+  {
+    "name": "PwD / Disability Certificate and UDID Card",
+    "category": "Certificates",
+    "department": "Medical Authority / Disability Empowerment Department",
+    "description": "Information about disability certification and the Unique Disability ID card.",
+    "eligibility": "The designated medical authority determines eligibility through the applicable assessment.",
+    "documents": ["Application details", "Accepted identity proof", "Recent photograph", "Relevant medical records"],
+    "portal": "https://swavlambancard.gov.in/",
+    "source": "https://depwd.gov.in/en/udid-scheme/"
+  },
+  {
+    "name": "Residence Certificate",
+    "category": "Certificates",
+    "department": "Revenue Department",
+    "description": "Certificate relating to a person's residence in a particular area.",
+    "eligibility": "Residence details are subject to verification by the competent authority.",
+    "documents": ["Application form", "Accepted identity proof", "Address supporting document"],
+    "portal": "https://vswsonline.ap.gov.in/#/home",
+    "source": "https://ntr.ap.gov.in/service/residence-certificate-19/"
+  },
+  {
+    "name": "EWS Income and Asset Certificate",
+    "category": "Certificates",
+    "department": "Revenue Department",
+    "description": "Income and asset certificate for eligible Economically Weaker Sections.",
+    "eligibility": "Subject to applicable income, asset and community criteria.",
+    "documents": ["Application form", "Accepted identity proof", "Income supporting documents", "Asset details, where required"],
+    "portal": "https://vswsonline.ap.gov.in/#/home",
+    "source": "https://gramawardsachivalayam.ap.gov.in/GSWS/downloads/MeeSevakiosk2/Revenue/User%20Manual%20Income%20%20Asset%20Certificate%20for%20Economically%20Weaker%20Sections%20%28EWS%29%20Ver%201.0%20%20Kiosk.pdf"
+  },
+  {
+    "name": "Family Member Certificate",
+    "category": "Certificates",
+    "department": "Revenue Department",
+    "description": "Certificate relating to family membership for applicable official purposes.",
+    "eligibility": "Depends on the purpose of the request and verification by the competent authority.",
+    "documents": ["Application form", "Accepted identity proof", "Relationship supporting records", "Death certificate, where applicable"],
+    "portal": "https://vswsonline.ap.gov.in/#/home",
+    "source": "https://guntur.ap.gov.in/service/legal-heir-certificate-14/"
+  },
+  {
+    "name": "Agricultural Income Certificate",
+    "category": "Certificates",
+    "department": "Revenue Department",
+    "description": "Certificate relating to income earned from agricultural activities.",
+    "eligibility": "Subject to verification of agricultural income details.",
+    "documents": ["Application form", "Accepted identity proof", "Agricultural land records", "Agricultural income supporting records"],
+    "portal": "https://vswsonline.ap.gov.in/#/home",
+    "source": "https://ntr.ap.gov.in/service/revenue-services/"
+  },
+  {
+    "name": "No Earning Member Certificate",
+    "category": "Certificates",
+    "department": "Revenue Department",
+    "description": "Certificate relating to the earning status of a household member.",
+    "eligibility": "Subject to verification by the concerned authority.",
+    "documents": ["Application form", "Accepted identity proof", "Family details", "Supporting income or non-earning status records"],
+    "portal": "https://vswsonline.ap.gov.in/#/home",
+    "source": "https://ntr.ap.gov.in/service/revenue-services/"
+  },
+  {
+    "name": "Possession Certificate",
+    "category": "Certificates",
+    "department": "Revenue Department",
+    "description": "Certificate relating to possession of land or property for applicable purposes.",
+    "eligibility": "Depends on property details and purpose of application.",
+    "documents": ["Application form", "Accepted identity proof", "Relevant land or property records"],
+    "portal": "https://vswsonline.ap.gov.in/#/home",
+    "source": "https://ntr.ap.gov.in/service/revenue-services/"
+  },
+  {
+    "name": "Small and Marginal Farmer Certificate",
+    "category": "Certificates",
+    "department": "Revenue Department",
+    "description": "Certificate relating to small and marginal farmer classification.",
+    "eligibility": "Subject to applicable landholding criteria and official verification.",
+    "documents": ["Application form", "Accepted identity proof", "Agricultural land records"],
+    "portal": "https://vswsonline.ap.gov.in/#/home",
+    "source": "https://onlineap.meeseva.gov.in/CitizenPortal/UserInterface/Citizen/DeptServices.aspx"
+  },
+  {
+    "name": "EBC Certificate",
+    "category": "Certificates",
+    "department": "Revenue Department",
+    "description": "Certificate service for eligible Economically Backward Classes applicants.",
+    "eligibility": "Subject to applicable government classification and verification.",
+    "documents": ["Application details", "Accepted identity proof", "Community supporting records, if required"],
+    "portal": "https://onlineap.meeseva.gov.in/",
+    "source": "https://ntr.ap.gov.in/service/revenue-services/"
+  },
+  {
+    "name": "Local Candidate Certificate",
+    "category": "Certificates",
+    "department": "Revenue Department",
+    "description": "Certificate service relating to local candidate status for applicable educational purposes.",
+    "eligibility": "Subject to applicable local candidate rules and verification.",
+    "documents": ["Application details", "Accepted identity proof", "Relevant study records", "Residence supporting records, if required"],
+    "portal": "https://onlineap.meeseva.gov.in/",
+    "source": "https://onlineap.meeseva.gov.in/CitizenPortal/UserInterface/Citizen/DeptServices.aspx"
+  },
+  {
+    "name": "Local Status Certificate",
+    "category": "Certificates",
+    "department": "Revenue Department",
+    "description": "Service relating to issuance of a local status certificate.",
+    "eligibility": "Subject to applicable local status rules and official verification.",
+    "documents": ["Application details", "Accepted identity proof", "Relevant residence or study records"],
+    "portal": "https://onlineap.meeseva.gov.in/",
+    "source": "https://anakapalli.ap.gov.in/gsws/"
+  },
+  {
+    "name": "Income Certificate for Students",
+    "category": "Education Certificates",
+    "department": "Revenue Department",
+    "description": "Income certificate service for student-related educational purposes.",
+    "eligibility": "Subject to the requirements of the relevant educational scheme or institution.",
+    "documents": ["Student details", "Accepted identity proof", "Parent or guardian income supporting records", "Educational institution details, if required"],
+    "portal": "https://onlineap.meeseva.gov.in/",
+    "source": "https://anakapalli.ap.gov.in/gsws/"
+  },
+  {
+    "name": "Integrated Certificate for Students",
+    "category": "Education Certificates",
+    "department": "Revenue Department",
+    "description": "Integrated certificate service for student-related purposes.",
+    "eligibility": "Subject to applicable student service requirements and verification.",
+    "documents": ["Student identity details", "Accepted date-of-birth proof", "Community supporting records, if required", "School records"],
+    "portal": "https://onlineap.meeseva.gov.in/",
+    "source": "https://anakapalli.ap.gov.in/gsws/"
+  },
+  {
+    "name": "Late Birth Registration",
+    "category": "Registration Services",
+    "department": "Municipal Administration / Panchayat Raj",
+    "description": "Service for registration of a birth after the prescribed registration period.",
+    "eligibility": "Subject to delayed registration rules and competent authority approval.",
+    "documents": ["Available birth records", "Parent or applicant identity details", "Supporting evidence of date and place of birth"],
+    "portal": "https://apseva.ap.gov.in/",
+    "source": "https://krishna.ap.gov.in/service/birth-certificate/"
+  },
+  {
+    "name": "Late Death Registration",
+    "category": "Registration Services",
+    "department": "Municipal Administration / Panchayat Raj",
+    "description": "Service for registration of a death after the prescribed registration period.",
+    "eligibility": "Subject to applicable delayed death registration rules and approval.",
+    "documents": ["Available death records", "Applicant identity proof", "Supporting evidence of death"],
+    "portal": "https://apseva.ap.gov.in/",
+    "source": "https://apseva.ap.gov.in/"
+  },
+  {
+    "name": "Duplicate Income Certificate",
+    "category": "Certificate Reissue",
+    "department": "Revenue Department",
+    "description": "Information about requesting a duplicate copy of an income certificate.",
+    "eligibility": "Subject to availability of the original certificate record and applicable service rules.",
+    "documents": ["Original certificate details, if available", "Accepted identity proof"],
+    "portal": "https://vswsonline.ap.gov.in/#/home",
+    "source": "https://apseva.ap.gov.in/"
+  },
+  {
+    "name": "Duplicate Residence Certificate",
+    "category": "Certificate Reissue",
+    "department": "Revenue Department",
+    "description": "Information about requesting a duplicate copy of a residence certificate.",
+    "eligibility": "Subject to verification of the original certificate record.",
+    "documents": ["Original certificate details, if available", "Accepted identity proof"],
+    "portal": "https://vswsonline.ap.gov.in/#/home",
+    "source": "https://apseva.ap.gov.in/"
+  },
+  {
+    "name": "Duplicate Integrated Certificate",
+    "category": "Certificate Reissue",
+    "department": "Revenue Department",
+    "description": "Information about requesting a duplicate copy of an integrated certificate.",
+    "eligibility": "Subject to verification of the original certificate record and applicable service rules.",
+    "documents": ["Original certificate details, if available", "Accepted identity proof", "Supporting community records, if requested"],
+    "portal": "https://vswsonline.ap.gov.in/#/home",
+    "source": "https://apseva.ap.gov.in/"
+  },
+  {
+    "name": "Reissue of EBC Certificate",
+    "category": "Certificate Reissue",
+    "department": "Revenue Department",
+    "description": "Information about reissuance of an EBC certificate.",
+    "eligibility": "Subject to verification of the previous certificate and applicable rules.",
+    "documents": ["Previous certificate details, if available", "Accepted identity proof"],
+    "portal": "https://onlineap.meeseva.gov.in/",
+    "source": "https://onlineap.meeseva.gov.in/CitizenPortal/UserInterface/Citizen/DeptServices.aspx"
+  },
+  {
+    "name": "Reissue of OBC Certificate",
+    "category": "Certificate Reissue",
+    "department": "Revenue Department",
+    "description": "Information about reissuance of an OBC certificate.",
+    "eligibility": "Subject to verification of the previous certificate and applicable rules.",
+    "documents": ["Previous certificate details, if available", "Accepted identity proof"],
+    "portal": "https://onlineap.meeseva.gov.in/",
+    "source": "https://onlineap.meeseva.gov.in/CitizenPortal/UserInterface/Citizen/DeptServices.aspx"
+  },
+  {
+    "name": "Reissue of Integrated Certificate",
+    "category": "Certificate Reissue",
+    "department": "Revenue Department",
+    "description": "Information about reissuance of an integrated certificate.",
+    "eligibility": "Subject to verification of the previous certificate and applicable rules.",
+    "documents": ["Previous certificate details, if available", "Accepted identity proof", "Supporting records, if requested"],
+    "portal": "https://onlineap.meeseva.gov.in/",
+    "source": "https://onlineap.meeseva.gov.in/CitizenPortal/UserInterface/Citizen/DeptServices.aspx"
+  },
+  {
+    "name": "Duplicate OBC / EBC / Integrated Certificate",
+    "category": "Certificate Reissue",
+    "department": "Revenue Department",
+    "description": "Information about duplicate copies of OBC, EBC or Integrated Certificates.",
+    "eligibility": "Subject to availability of the original certificate record and department verification.",
+    "documents": ["Original certificate details, if available", "Accepted identity proof"],
+    "portal": "https://onlineap.meeseva.gov.in/",
+    "source": "https://onlineap.meeseva.gov.in/CitizenPortal/UserInterface/Citizen/DeptServices.aspx"
+  },
+  {
+    "name": "No Property Certificate",
+    "category": "Certificates",
+    "department": "Revenue Department",
+    "description": "Information about the No Property Application Service.",
+    "eligibility": "Subject to applicable rules and verification by the competent authority.",
+    "documents": ["Application details", "Accepted identity proof", "Other records requested by the department"],
+    "portal": "https://onlineap.meeseva.gov.in/",
+    "source": "https://onlineap.meeseva.gov.in/CitizenPortal/UserInterface/Citizen/DeptServices.aspx"
+  },
+  {
+    "name": "Change of Name Application",
+    "category": "Other Revenue Services",
+    "department": "Revenue Department",
+    "description": "Application service relating to change of name.",
+    "eligibility": "Subject to the applicable procedure and supporting evidence.",
+    "documents": ["Application details", "Accepted identity proof", "Relevant name supporting records"],
+    "portal": "https://onlineap.meeseva.gov.in/",
+    "source": "https://onlineap.meeseva.gov.in/CitizenPortal/UserInterface/Citizen/DeptServices.aspx"
+  },
+  {
+    "name": "Agricultural Land Value Service",
+    "category": "Land and Revenue Services",
+    "department": "Revenue Department",
+    "description": "Agricultural land value-related service.",
+    "eligibility": "Subject to applicable land details and department verification.",
+    "documents": ["Application details", "Accepted identity proof", "Relevant agricultural land records"],
+    "portal": "https://onlineap.meeseva.gov.in/",
+    "source": "https://onlineap.meeseva.gov.in/CitizenPortal/UserInterface/Citizen/DeptServices.aspx"
+  }
+]
